@@ -1,0 +1,14 @@
+name: TRocket
+version: '${version}'
+main: com.example.trocket.TRocketPlugin
+api-version: '1.21'
+description: Builds 5-block inverted-T homing rockets with spyglass targeting, block highlights, projectile shattering, and material-based effects.
+commands:
+  trocket:
+    description: Manage TRocket plugin settings
+    usage: /trocket <reload|toggle|status>
+    permission: trocket.admin
+permissions:
+  trocket.admin:
+    description: Allows using /trocket commands
+    default: op

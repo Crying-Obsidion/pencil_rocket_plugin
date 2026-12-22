@@ -1,0 +1,34 @@
+# Основные настройки
+enabled: true
+require-player-placed: true
+messages-enabled: true
+
+# Защита от случайного срабатывания
+require-same-block: true
+require-full-cube: true
+require-free-space: true
+require-sneaking: false
+build-window-seconds: 15
+cooldown-seconds: 5
+
+# Наведение через подзорную трубу
+require-spyglass-target: true
+give-spyglass: true
+consume-spyglass: true
+spyglass-range: 128.0
+
+# Параметры взлёта и полёта
+launch-height: 10.0
+launch-speed: 0.25
+initial-homing-speed: 0.35
+max-homing-speed: 0.90
+homing-acceleration: 0.05
+steer-factor: 0.24
+
+# Сбивание снарядами
+breakable-by-projectiles: true
+projectile-triggers-explosion: false
+
+# Взрыв
+explosion-power: 4.5
+break-blocks: true
